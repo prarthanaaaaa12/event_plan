@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EventWave — Discover. Book. Experience.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <canvas id="smokeCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">Event<span>Wave</span></div>
+    <ul class="nav-links">
+      <li><a href="#events">Discover</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" id="navGetTickets">Get Tickets</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">EVENTS</div>
+    <div class="hero-content">
+      <p class="hero-tag">✦ Live Events Near You</p>
+      <h1 class="hero-title">Discover<br><span>Unforgettable</span><br>Experiences</h1>
+      <p class="hero-sub">Book tickets to concerts, festivals, conferences & more — all in one place.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" id="heroExplore">Explore Events</button>
+        <button class="btn-ghost" id="heroTrailer">Watch Trailer ▶</button>
+      </div>
+    </div>
+    <div class="hero-ticker">
+      <div class="ticker-track">
+        <span>🎵 Music Fest 2026</span><span>•</span>
+        <span>🎭 Theatre Night</span><span>•</span>
+        <span>🏟️ Sports Live</span><span>•</span>
+        <span>🎤 Stand-Up Comedy</span><span>•</span>
+        <span>🎨 Art Exhibition</span><span>•</span>
+        <span>🎵 Music Fest 2026</span><span>•</span>
+        <span>🎭 Theatre Night</span><span>•</span>
+        <span>🏟️ Sports Live</span><span>•</span>
+        <span>🎤 Stand-Up Comedy</span><span>•</span>
+        <span>🎨 Art Exhibition</span><span>•</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section class="events-section" id="events">
+    <div class="section-header">
+      <p class="section-tag">✦ Handpicked For You</p>
+      <h2>Trending <span>Events</span></h2>
+    </div>
+
+    <!-- FILTER PILLS -->
+    <div class="filter-pills">
+      <button class="pill active" data-filter="all">All</button>
+      <button class="pill" data-filter="Music">🎵 Music</button>
+      <button class="pill" data-filter="Tech">💻 Tech</button>
+      <button class="pill" data-filter="Comedy">🎤 Comedy</button>
+      <button class="pill" data-filter="Art">🎨 Art</button>
+    </div>
+
+    <div class="events-grid">
+      <div class="event-card" data-category="Music">
+        <div class="card-img" style="background: linear-gradient(135deg, #ff6b35, #f7c59f)">
+          <span class="card-badge">Music</span>
+          <div class="card-date">JUN 21</div>
+        </div>
+        <div class="card-body">
+          <h3>Neon Horizon Festival</h3>
+          <p>📍 Bengaluru Palace Grounds</p>
+          <div class="card-footer">
+            <span class="price">₹1,499</span>
+            <button class="book-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card featured" data-category="Tech">
+        <div class="card-img" style="background: linear-gradient(135deg, #0f3460, #533483)">
+          <span class="card-badge">Tech</span>
+          <div class="card-date">JUL 05</div>
+        </div>
+        <div class="card-body">
+          <h3>DevCon India 2026</h3>
+          <p>📍 NIMHANS Convention Centre</p>
+          <div class="card-footer">
+            <span class="price">₹2,999</span>
+            <button class="book-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card" data-category="Comedy">
+        <div class="card-img" style="background: linear-gradient(135deg, #f72585, #7209b7)">
+          <span class="card-badge">Comedy</span>
+          <div class="card-date">JUL 12</div>
+        </div>
+        <div class="card-body">
+          <h3>LOL Night — Biswa Live</h3>
+          <p>📍 Chowdiah Memorial Hall</p>
+          <div class="card-footer">
+            <span class="price">₹899</span>
+            <button class="book-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="event-card" data-category="Art">
+        <div class="card-img" style="background: linear-gradient(135deg, #06d6a0, #118ab2)">
+          <span class="card-badge">Art</span>
+          <div class="card-date">AUG 03</div>
+        </div>
+        <div class="card-body">
+          <h3>Canvas & Culture Expo</h3>
+          <p>📍 Bangalore International Centre</p>
+          <div class="card-footer">
+            <span class="price">₹499</span>
+            <button class="book-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <p class="section-tag">✦ Who We Are</p>
+        <h2 class="about-title">India's Most <span>Exciting</span> Event Platform</h2>
+        <p class="about-desc">EventWave connects passionate people with unforgettable live experiences — from underground music gigs to massive tech conferences. We obsess over seamless booking so you can focus on the moment.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Events Listed</span></div>
+          <div class="stat"><span class="stat-num">80K+</span><span class="stat-label">Tickets Booked</span></div>
+          <div class="stat"><span class="stat-num">12</span><span class="stat-label">Cities</span></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="about-card">
+          <div class="about-card-icon">🎯</div>
+          <h4>Curated Picks</h4>
+          <p>Every event is handpicked for quality and experience.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">🔒</div>
+          <h4>Secure Booking</h4>
+          <p>End-to-end encrypted checkout. Your data stays safe.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">⚡</div>
+          <h4>Instant Confirmation</h4>
+          <p>Tickets in your inbox within seconds of booking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <p class="section-tag">✦ Get In Touch</p>
+      <h2>List Your <span>Event</span></h2>
+      <p class="contact-sub">Want to host an event on EventWave? Drop us a message.</p>
+      <div class="contact-form">
+        <div class="form-row">
+          <input type="text" id="cName" placeholder="Your Name" class="form-input"/>
+          <input type="email" id="cEmail" placeholder="Your Email" class="form-input"/>
+        </div>
+        <input type="text" id="cEvent" placeholder="Event Name & Type" class="form-input full"/>
+        <textarea id="cMsg" placeholder="Tell us about your event..." class="form-textarea"></textarea>
+        <button class="btn-primary submit-btn" id="submitContact">Send Message ✦</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="logo" style="font-size:1.5rem">Event<span>Wave</span></div>
+      <p class="footer-copy">© 2026 EventWave. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#events">Discover</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TRAILER MODAL -->
+  <div class="modal-overlay" id="trailerModal">
+    <div class="trailer-modal">
+      <button class="modal-close" id="trailerClose">✕</button>
+      <div class="trailer-inner">
+        <div class="trailer-placeholder">
+          <div class="play-icon">▶</div>
+          <p>EventWave — Feel The Energy</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-ticket">
+        <div class="ticket-left">
+          <p class="ticket-label">EVENT</p>
+          <h3 id="modalTitle">Neon Horizon Festival</h3>
+          <p id="modalLocation">📍 Bengaluru Palace Grounds</p>
+          <p id="modalDate">🗓️ June 21, 2026</p>
+        </div>
+        <div class="ticket-divider">
+          <div class="circle top"></div>
+          <div class="circle bottom"></div>
+        </div>
+        <div class="ticket-right">
+          <p class="ticket-label">TICKETS</p>
+          <div class="ticket-counter">
+            <button id="minus">−</button>
+            <span id="ticketCount">1</span>
+            <button id="plus">+</button>
+          </div>
+          <p class="ticket-price-label">Total</p>
+          <p class="ticket-total" id="ticketTotal">₹1,499</p>
+          <button class="confirm-btn" id="confirmBtn">Confirm Booking</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast">🎉 Booking Confirmed! Check your email.</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
